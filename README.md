@@ -1,4 +1,5 @@
-Nama kelompok = 1
+www.linkedin.com/in/azizah-dwiyanti-dasopang-627ab23a5
+Nama kelompok 1
 1.Arzizah dwiyanti dasopang(4)
 2.bilqis rifat safaa(7)
 3.dimas ramadhan(8)
