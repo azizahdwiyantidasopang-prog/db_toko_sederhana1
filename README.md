@@ -1,3 +1,7 @@
+Nama kelompok = 1
+1.Arzizah dwiyanti dasopang(4)
+2.bilqis rifat safaa(7)
+3.dimas ramadhan(8)
 # db_toko_sederhana1
 Toko Sederhana Database (DDL Documentation)
 
